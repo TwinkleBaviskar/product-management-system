@@ -52,7 +52,7 @@ A Django-based web application with user authentication and role-based access co
 ### Step 1: Clone or Download
 
     git clone https://github.com/TwinkleBaviskar/product-management-system.git
-    cd product-management-system
+    cd backend
 ### Step 2: Create Virtual Environment
 
     python -m venv venv
@@ -196,5 +196,6 @@ User Registration: http://localhost:8000/accounts/register/
 **Developed By,**
 
 **Twinkle Baviskar**
+
 
 
